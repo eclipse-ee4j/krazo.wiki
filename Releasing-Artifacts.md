@@ -37,7 +37,12 @@ Then commit the changes and tag the result:
     git commit -am "Preparing ${RELEASE_VERSION} release"
     git tag -a -m "${RELEASE_VERSION}" ${RELEASE_VERSION}
 
-Then push the branch to the upstream repository:
+The next step is to update the version for the next development iteration:
+
+    mvn versions:set -DgenerateBackupPoms=false -DnewVersion=${DEVELOP_VERSION}
+    git commit -am "Preparing for next development iteration"
+
+Then push the release branch to the upstream repository:
 
     git push upstream release --follow-tags
 
