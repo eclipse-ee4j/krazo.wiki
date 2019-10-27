@@ -30,6 +30,7 @@ Now verify that everything is fine:
 
 * Use `git diff` to check that all version were updated
 * Use `grep` to look if there are any SNAPSHOT dependencies left
+* Verify that `spec.version` is set correctly in the parent pom.
 * Maybe more?
 
 Then commit the changes and tag the result:
