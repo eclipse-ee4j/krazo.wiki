@@ -53,6 +53,6 @@ Now proceed with the next section.
 
 Now open our [Jenkins instance](https://ci.eclipse.org/krazo/).
 
-In the first step you should check that there is no existing staging repository on Nexus. You can do this by running the [staging-list](https://ci.eclipse.org/krazo/job/staging-list/) and inspecting the output or by manually logging into the OSSRH Nexus server.
+In the first step you should check that there is no existing staging repository on Nexus. You can do this by running the [staging-list](https://ci.eclipse.org/krazo/job/staging-list/) and inspecting the output or by manually logging into the [OSSRH Nexus server](https://oss.sonatype.org/).
 
 Now run the [release](https://ci.eclipse.org/krazo/job/release/) job. The job expects the git tag to release as the only parameter. The job will checkout the corresponding tag, build the artifacts, sign them and upload them to a new Nexus staging repository.
