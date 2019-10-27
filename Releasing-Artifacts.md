@@ -69,6 +69,10 @@ To release the staging repository to Maven Central, start the [staging-release][
 
 If anything goes wrong, you can drop the current staging repository using the [staging-drop][staging-drop] job and start over.
 
+## Final steps
+
+The last step is to merge the `release` branch into the `master` branch. Because we are using a protected branch, this can only be done via a pull request. So just create a pull request to integrate the `release` branch into the `master` branch.
+
 [staging-list]: https://ci.eclipse.org/krazo/job/staging-list/
 [staging-close]: https://ci.eclipse.org/krazo/job/staging-close/
 [staging-release]: https://ci.eclipse.org/krazo/job/staging-release/
