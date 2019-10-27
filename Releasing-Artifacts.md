@@ -53,11 +53,11 @@ Now proceed with the next section.
 
 Now open our [Jenkins instance](https://ci.eclipse.org/krazo/).
 
-In the first step you should check that there is no existing staging repository on Nexus. You can do this by running the [staging-list](https://ci.eclipse.org/krazo/job/staging-list/) and inspecting the output or by manually logging into the [OSSRH Nexus server](https://oss.sonatype.org/).
+In the first step you should check that there is no existing staging repository on Nexus. You can do this by running the [staging-list][staging-list] and inspecting the output or by manually logging into the [OSSRH Nexus server](https://oss.sonatype.org/).
 
 Now run the [release](https://ci.eclipse.org/krazo/job/release/) job. The job expects the git tag to release as the only parameter. The job will checkout the corresponding tag, build the artifacts, sign them and upload them to a new Nexus staging repository.
 
-If the job was successful, you should close the newly created staging repository. First run [staging-list](https://ci.eclipse.org/krazo/job/staging-list/) again to obtain the repository id. Then run [staging-close](https://ci.eclipse.org/krazo/job/staging-close/) and provide the repository id for the `REPO_ID` parameter. If you have a OSSRH account, you can also do this via the UI.
+If the job was successful, you should close the newly created staging repository. First run [staging-list][staging-list] again to obtain the repository id. Then run [staging-close][staging-close] and provide the repository id for the `REPO_ID` parameter. If you have a OSSRH account, you can also do this via the UI.
 
 Now you can check the staging repository contents:
 
@@ -65,4 +65,11 @@ Now you can check the staging repository contents:
 
 If you are performing real major/minor release and not a patch/RC/beta release, you must now first the release review before continuing with the next step.
 
-To release the staging repository to Maven Central, start the [staging-release](https://ci.eclipse.org/krazo/job/staging-release/) job and provide the repository ID as a parameter as already done for the close operation. The job will release the repository to Maven Central AND automatically drop it after that.
+To release the staging repository to Maven Central, start the [staging-release][staging-release] job and provide the repository ID as a parameter as already done for the close operation. The job will release the repository to Maven Central AND automatically drop it after that.
+
+If anything goes wrong, you can drop the current staging repository using the [staging-drop][staging-drop] job and start over.
+
+[staging-list]: https://ci.eclipse.org/krazo/job/staging-list/
+[staging-close]: https://ci.eclipse.org/krazo/job/staging-close/
+[staging-release]: https://ci.eclipse.org/krazo/job/staging-release/
+[staging-drop]: https://ci.eclipse.org/krazo/job/staging-drop/
