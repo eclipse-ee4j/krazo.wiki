@@ -62,3 +62,7 @@ If the job was successful, you should close the newly created staging repository
 Now you can check the staging repository contents:
 
     https://oss.sonatype.org/content/repositories/${REPO_ID}
+
+If you are performing real major/minor release and not a patch/RC/beta release, you must now first the release review before continuing with the next step.
+
+To release the staging repository to Maven Central, start the [staging-release](https://ci.eclipse.org/krazo/job/staging-release/) job and provide the repository ID as a parameter as already done for the close operation. The job will release the repository to Maven Central AND automatically drop it after that.
