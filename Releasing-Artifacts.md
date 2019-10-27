@@ -73,6 +73,12 @@ If anything goes wrong, you can drop the current staging repository using the [s
 
 The last step is to merge the `release` branch into the `master` branch. Because we are using a protected branch, this can only be done via a pull request. So just create a pull request to integrate the `release` branch into the `master` branch.
 
+Other things worth checking:
+
+* Close/Update corresponding milestone on GitHub
+* Update project page version metadata available [here](https://github.com/mvc-spec/www.mvc-spec.org/blob/master/conf/versions.json)
+
+
 [staging-list]: https://ci.eclipse.org/krazo/job/staging-list/
 [staging-close]: https://ci.eclipse.org/krazo/job/staging-close/
 [staging-release]: https://ci.eclipse.org/krazo/job/staging-release/
