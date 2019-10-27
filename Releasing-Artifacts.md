@@ -57,4 +57,8 @@ In the first step you should check that there is no existing staging repository 
 
 Now run the [release](https://ci.eclipse.org/krazo/job/release/) job. The job expects the git tag to release as the only parameter. The job will checkout the corresponding tag, build the artifacts, sign them and upload them to a new Nexus staging repository.
 
-If the job was successful, you should close the newly created staging repository. First run [staging-list](https://ci.eclipse.org/krazo/job/staging-list/) again to obtain the repository id. Then run [staging-close](https://ci.eclipse.org/krazo/job/staging-close/) and provide the repository id for the `REPO_ID` parameter. 
+If the job was successful, you should close the newly created staging repository. First run [staging-list](https://ci.eclipse.org/krazo/job/staging-list/) again to obtain the repository id. Then run [staging-close](https://ci.eclipse.org/krazo/job/staging-close/) and provide the repository id for the `REPO_ID` parameter. If you have a OSSRH account, you can also do this via the UI.
+
+Now you can check the staging repository contents:
+
+    https://oss.sonatype.org/content/repositories/${REPO_ID}
