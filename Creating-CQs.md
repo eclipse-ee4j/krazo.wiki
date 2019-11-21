@@ -6,8 +6,11 @@ We need to file [CQs](https://www.eclipse.org/projects/handbook/#ip-cq) for all 
 
 The two most important dependency types are:
 
-  * **Prerequisite (prereq)**: Required by Krazo to provide core functionality
-  * **Works With Dependency (workswith)**: Krazo's functionality is enhanced with this dependency or the dependency is required at build-time only.
+* **Prerequisite (prereq)**
+  *  Required by Krazo to provide core functionality
+* **Works With Dependency (workswith)**
+  * Krazo's functionality is enhanced with this dependency 
+  * The dependency is required at build-time only
 
 Use the following decision tree for dependency:
 
