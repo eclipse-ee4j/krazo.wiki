@@ -11,10 +11,14 @@ The two most important dependency types are:
 
 Use the following decision tree for dependency:
 
-  * Maven scope is `test`-scoped or only used for testing / for the build (Maven plugins, JUnit, Arquillian adapters, ...)
-    * -> **workswith**
-  * Other scopes:
-    * Dependency is used by an extension (Everything in the `ext` directory like Thymeleaf)
-      * -> **workswith** 
-    * Everything else:
-      * -> **prereq**
+* Maven scope is `test`-scoped or only used for testing / for the build (Maven plugins, JUnit, Arquillian adapters, ...)
+  * -> **workswith**
+* Other scopes:
+  * Dependency is used by an extension (Everything in the `ext` directory like Thymeleaf)
+    * -> **workswith** 
+  * Everything else:
+    * -> **prereq**
+
+## Creating the CQ
+
+Open the [Create a Contribution Questionnaire](https://projects.eclipse.org/projects/ee4j.krazo/cq/create) form.
