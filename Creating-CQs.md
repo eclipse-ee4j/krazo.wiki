@@ -1,0 +1,20 @@
+# Creating CQs
+
+We need to file [CQs](https://www.eclipse.org/projects/handbook/#ip-cq) for all our dependencies. This wiki page gives a brief overview about how to create a CQ correctly.
+
+## Dependency type
+
+The two most important dependency types are:
+
+  * **Prerequisite (prereq)**: Required by Krazo to provide core functionality
+  * **Works With Dependency (workswith)**: Krazo's functionality is enhanced with this dependency or the dependency is required at build-time only.
+
+Use the following decision tree for dependency:
+
+  * Maven scope is `test`-scoped or only used for testing / for the build (Maven plugins, JUnit, Arquillian adapters, ...)
+    * -> **workswith**
+  * Other scopes:
+    * Dependency is used by an extension (Everything in the `ext` directory like Thymeleaf)
+      * -> **workswith** 
+    * Everything else:
+      * -> **prereq**
