@@ -21,4 +21,8 @@ Use the following decision tree for dependency:
 
 ## Creating the CQ
 
-Open the [Create a Contribution Questionnaire](https://projects.eclipse.org/projects/ee4j.krazo/cq/create) form.
+* Open the [Create a Contribution Questionnaire](https://projects.eclipse.org/projects/ee4j.krazo/cq/create) form.
+* Select *Third-Party Code Request*
+* Search for the library in the corresponding version.
+  * If you find an exact match, select it (most of the following steps will be skipped in this case)
+  * Otherwise enter the full name of the dependency including it's version
