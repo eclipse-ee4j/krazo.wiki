@@ -3,6 +3,7 @@
 ## Documentation
 
   * [Running the TCK](https://github.com/eclipse-ee4j/krazo/wiki/Running-the-TCK)
+  * [Creating CQs](https://github.com/eclipse-ee4j/krazo/wiki/Creating-CQs)
 
 ## Release Process
 
