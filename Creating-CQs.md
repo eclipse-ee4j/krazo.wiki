@@ -36,7 +36,7 @@ CQs always refer to a specific version of that dependency. However, patch releas
 * Select *Third-Party Code Request*
 * Search for the library in the corresponding version.
   * If you find an exact match, select it. Most of the following steps will be skipped in this case. (Piggyback CQs)
-  * Otherwise enter the full name of the dependency including it's version
+  * Otherwise enter the full name of the dependency including the version
 * Now enter the following data into the form:
   * Due Diligence Type:
     * Type A
