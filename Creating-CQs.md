@@ -22,11 +22,15 @@ Use the following decision tree for dependency:
   * Everything else:
     * -> **prereq**
 
+## Dependency versions
+
+CQs always refer to a specific version of that dependency. However, patch releases don't require a new CQ. So updating a dependency from 1.2.3 to 1.2.7 is fine, but updating to 1.3.0 would require a new CQ.
+
 ## Creating the CQ
 
 * Open the [Create a Contribution Questionnaire](https://projects.eclipse.org/projects/ee4j.krazo/cq/create) form.
 * Select *Third-Party Code Request*
 * Search for the library in the corresponding version.
-  * If you find an exact match, select it (most of the following steps will be skipped in this case)
+  * If you find an exact match, select it. Most of the following steps will be skipped in this case. (Piggyback CQs)
   * Otherwise enter the full name of the dependency including it's version
 * More TODO...
