@@ -16,7 +16,7 @@ The two most important dependency types are:
   * Krazo's functionality is enhanced with this dependency 
   * The dependency is required at build-time only
 
-Use the following decision tree for dependency:
+Use the following decision tree:
 
 * Maven scope is `test`-scoped or only used for testing / for the build (Maven plugins, JUnit, Arquillian adapters, ...)
   * -> **workswith**
