@@ -54,11 +54,20 @@ CQs always refer to a specific version of that dependency. However, patch releas
     * "Binary only" (Which is actually not correct, but the PMI doesn't allow other values)
   * Modified
     * Unmodified 
-* Confirm the preview by clicking "Finish"
-* Open the CQ by clicking on the corresponding link which will take you to Ipzilla
-* If the dependency is "workswith" add a comment like this:
+* Click "Finish" and open the just created CQ which will take you to IPZilla
+* If the dependency is "workswith", add a manual comment like this:
   * "Please note that this is a workswith-dependency"
-
-
+* After some time (up to 30 minutes), a bot will comment on the issue asking for the source code of the dependency.
+  * You don't have to wait for this comment. You can also proceed with the following steps immediately.
+  * The code is actually not required for "workswith" dependencies, but the bot will ask for the code anyway
+  * The CQ will only proceed to the next step in the process if you add an attachment. So I usually also add the code for "workswith" dependencies, although it is not required.
+* Upload the source code
+  * For dependencies hosted on GitHub I usually select the tag representing the version of the dependency we want to use and then select "Clone or download" and download the source as a ZIP file. In the non-GitHub case you may have to do it differently
+  * Click on "Add attachement" in the CQ:
+    * File:
+      * Select the source code zip
+    * Description:
+      * "Source code of Foobar x.y.z"
+* Now wait for feedback of the IP-team.
 
 
