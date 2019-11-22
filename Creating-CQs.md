@@ -63,7 +63,7 @@ CQs always refer to a specific version of that dependency. However, patch releas
   * The CQ will only proceed to the next step in the process if you add an attachment. So I usually also add the code for "workswith" dependencies, although it is not required.
 * Upload the source code
   * For dependencies hosted on GitHub I usually select the tag representing the version of the dependency we want to use and then select "Clone or download" and download the source as a ZIP file. In the non-GitHub case you may have to do it differently
-  * Click on "Add attachement" in the CQ:
+  * Click on "Add attachment" in the CQ:
     * File:
       * Select the source code zip
     * Description:
