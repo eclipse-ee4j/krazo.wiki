@@ -54,6 +54,11 @@ CQs always refer to a specific version of that dependency. However, patch releas
     * "Binary only" (Which is actually not correct, but the PMI doesn't allow other values)
   * Modified
     * Unmodified 
+* Confirm the preview by clicking "Finish"
+* Open the CQ by clicking on the corresponding link which will take you to Ipzilla
+* If the dependency is "workswith" add a comment like this:
+  * "Please note that this is a workswith-dependency"
+
 
 
 
