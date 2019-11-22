@@ -33,4 +33,27 @@ CQs always refer to a specific version of that dependency. However, patch releas
 * Search for the library in the corresponding version.
   * If you find an exact match, select it. Most of the following steps will be skipped in this case. (Piggyback CQs)
   * Otherwise enter the full name of the dependency including it's version
-* More TODO...
+* Now enter the following data into the form:
+  * Due Diligence Type:
+    * Type A
+  * Description
+    * "Maven compile-scoped dependency on Foobar x.y.z"
+  * Intellectual Property Rights
+    * No (in most case)
+  * Cryptography
+    * No (in most case)
+  * Project Website of the Contribution
+    * The official site or GitHub repo of the dependency
+  * Source URL
+    * Something like the GitHub link. I usually also select the corresponding version tag in GitHub before copying the URL which ensures that the link points to the correct version of the source code.
+  * License
+    * Check `LICENSE` file or project site
+  * Other License
+    * Usually empty
+  * Distribution
+    * "Binary only" (Which is actually not correct, but the PMI doesn't allow other values)
+  * Modified
+    * Unmodified 
+
+
+
