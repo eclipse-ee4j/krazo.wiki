@@ -17,7 +17,7 @@ Use the following decision tree for dependency:
 * Maven scope is `test`-scoped or only used for testing / for the build (Maven plugins, JUnit, Arquillian adapters, ...)
   * -> **workswith**
 * Other scopes:
-  * Dependency is used by an extension (Everything in the `ext` directory like Thymeleaf, see [here](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=21115#c4))
+  * Dependency is used by an extension (Everything in the `ext` directory, see [here](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=21115#c4))
     * -> **workswith** 
   * Everything else:
     * -> **prereq**
