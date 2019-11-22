@@ -2,6 +2,10 @@
 
 We need to file [CQs](https://www.eclipse.org/projects/handbook/#ip-cq) for all our dependencies. This wiki page gives a brief overview about how to create a CQ correctly.
 
+You can learn more details about the process here:
+
+ * [Third Party Content](https://www.eclipse.org/projects/handbook/#ip-third-party) section of the Eclipse Project Handbook
+
 ## Dependency type
 
 The two most important dependency types are:
