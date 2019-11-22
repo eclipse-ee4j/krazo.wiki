@@ -18,7 +18,7 @@ The two most important dependency types are:
 
 Use the following decision tree:
 
-* Maven scope is `test` or only used for testing/building (Maven plugins, JUnit, Arquillian)
+* Maven scope is `test` or only used for testing/building (Maven plugins, JUnit, Arquillian). See [here](https://wiki.eclipse.org/Development_Resources/IP/Test_and_Build_Dependencies).
   * -> **workswith**
 * Other scopes:
   * Dependency is used by an extension (Everything in the `ext` directory, see [here](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=21115#c4))
