@@ -20,7 +20,7 @@ Use the following decision tree:
 
 * Maven `test` scope or only used for testing/building (Maven plugins, Arquillian). See [here](https://wiki.eclipse.org/Development_Resources/IP/Test_and_Build_Dependencies).
   * -> **workswith**
-* Other scopes:
+* Maven `compile` and `provided` scope:
   * Dependency is used by an extension (Everything in the `ext` directory, see [here](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=21115#c4))
     * -> **workswith** 
   * Everything else:
