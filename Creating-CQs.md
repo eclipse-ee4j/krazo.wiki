@@ -72,6 +72,7 @@ CQs always refer to a specific version of that dependency. However, patch releas
       * Select the source code zip
     * Description:
       * "Source code of Foobar x.y.z"
+  * Now click "issue addressed, return CQ to IP-Team"
 * Now wait for feedback of the IP-team.
 
 
