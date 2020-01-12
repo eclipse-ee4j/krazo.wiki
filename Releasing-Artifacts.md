@@ -22,7 +22,7 @@ Switch to the branch, from which you want to do the release. This will typically
 
 The release should be performed on a separate branch:
 
-    git checkout -b release-tmp master
+    git checkout -b release-tmp
 
 Now update the relevant versions in the `pom.xml`:
 
