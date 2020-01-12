@@ -9,20 +9,15 @@ This section describes how to release Eclipse Krazo artifacts to Maven Central.
 
 ## Preparing the release
 
-This step is currently performed manually. We may decide to integrate it into the Jenkins release job later on.
+First define three environment variables. This will allow you to copy & paste the following commands:
 
-First define two environment variables. This will allow you to copy & paste the following commands:
-
+    export BASE_BRANCH="master"
     export RELEASE_VERSION="1.0.0-Beta1"
     export DEVELOP_VERSION="1.0.0-SNAPSHOT"
 
-Switch to the branch, from which you want to do the release. This will typically be `master` from milestones and release branches like `release-1.0` for real relases.
-
-    git checkout master
-
 The release should be performed on a separate branch:
 
-    git checkout -b release-tmp
+    git checkout -b jenkins-release ${BASE_BRANCH}
 
 Now update the relevant versions in the `pom.xml`:
 
@@ -47,7 +42,7 @@ The next step is to update the version for the next development iteration:
 
 Then push the release branch to the upstream repository:
 
-    git push upstream release-tmp --follow-tags
+    git push upstream jenkins-release --follow-tags
 
 Now proceed with the next section.
 
@@ -73,7 +68,7 @@ If anything goes wrong, you can drop the current staging repository using the [s
 
 ## Final steps
 
-The last step is to merge the `release` branch into the `master` branch. Because we are using a protected branch, this can only be done via a pull request. So just create a pull request to integrate the `release` branch into the `master` branch.
+The last step is to merge the `jenkins-release` branch into the base branch. Because we are using a protected branch, this can only be done via a pull request. So just create a pull request to integrate the `jenkins-release` branch into the corresponding branch.
 
 Other things worth checking:
 
