@@ -21,7 +21,7 @@ cd $WILDFLY_HOME/bin
 After your container has started up, go to the `tck` directory of Krazo and execute the following command:
 
 ```sh
-mvn -Ptck-wildfly test
+mvn -Ptck-wildfly test surefire-report:report
 ```
 
 Please note that you have to enable the profile for the corresponding target container (`tck-wildfly`, `tck-glassfish`, `tck-liberty`, etc).
