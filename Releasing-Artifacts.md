@@ -58,7 +58,7 @@ If the job was successful, you should close the newly created staging repository
 
 Now you can check the staging repository contents:
 
-    https://oss.sonatype.org/content/repositories/${REPO_ID}
+    https://jakarta.oss.sonatype.org/content/repositories/${REPO_ID}
 
 If you are performing real major/minor release and not a patch/RC/beta release, you must now first the release review before continuing with the next step.
 
